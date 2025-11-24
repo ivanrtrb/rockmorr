@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Fetch API — Rock Music</header>
+
+<div class="container">
+    <button onclick="loadText()">Загрузить сообщение</button>
+    <p id="msg"></p>
+</div>
+
+<script>
+function loadText() {
+    fetch("fetch_api.txt")
+        .then(res => res.text())
+        .then(data => {
+            document.getElementById("msg").innerText = data;
+        });
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    transition: background 0.4s;
+}
+
+header {
+    background: #222;
+    padding: 20px;
+    font-size: 26px;
+    text-align: center;
+    color: #f33;
+    font-weight: bold;
+    position: sticky;
+    top: 0;
+}
+
+.container {
+    padding: 20px;
+}
+
+/* кнопки */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #333;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* блок изображений */
+.image-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.rock-img {
+    width: 180px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #000;
+}
+
+/* текст под картинками */
+.rock-text {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+/* анимация */
+#topHeader.show {
+    top: 0;
+}
